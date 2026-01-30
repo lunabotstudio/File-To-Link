@@ -66,8 +66,6 @@ class BUTTON(object):
             ],
             [
                 InlineKeyboardButton("🔥 Uᴘᴅᴀᴛᴇ Cʜᴀɴɴᴇʟ", url=f'https://t.me/{Telegram.UPDATES_CHANNEL}')
-            ],[
-                InlineKeyboardButton("Share Me", url=f'http://t.me/share/url?url=%2A%2AHey%20👋,%2A%2A%0A%2A%2ACheckout%20%2A%2A%40LunaFileToLinkBot%2A%2A%20for%20searching%20latest%20movies%20and%20series%20in%20multiple%20languages,%20it's%20just%20a%20awesome%20bot%20😍%2A%2A}')
             ]
         ]
     )
