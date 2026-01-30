@@ -36,9 +36,9 @@ class Telegram:
     'START_PICS',
     ",".join([
         "https://files.catbox.moe/a0js39.jpg",
-        "https://files.catbox.moe/ni25rb.jpg",
-        "https://files.catbox.moe/561dmo.jpg",
-        "https://files.catbox.moe/wryhyh.jpg",
+        "https://graph.org/file/fef31a5b22070ac83eb40-46237caa18803737e1.jpg",
+        "https://graph.org/file/fef31a5b22070ac83eb40-46237caa18803737e1.jpg",
+        "https://graph.org/file/f63b5bda508ff90755e7b-46bee2dca618941b1d.jpg",
     ])
     )
     START_PICS = [url.strip() for url in START_PICS_STRING.split(',')]
