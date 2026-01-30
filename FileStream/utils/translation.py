@@ -24,7 +24,7 @@ class LANG(object):
 <b><i>➠ Aᴅᴅ Mᴇ As Aɴ Aᴅᴍɪɴ Iɴ Cʜᴀɴɴᴇʟ</i></b>
 <b><i>➠ Sᴇɴᴅ Mᴇ Aɴʏ Dᴏᴄᴜᴍᴇɴᴛ Oʀ Mᴇᴅɪᴀ</i></b>
 <b><i>➠ I Wɪʟʟ Pʀᴏᴠɪᴅᴇ Sᴛʀᴇᴀᴍᴀʙʟᴇ Lɪɴᴋ</i></b>\n
-<b><i>Aᴅᴜʟᴛ Cᴏɴᴛᴇɴᴛ Sᴛʀɪᴄᴛʟʏ Pʀᴏʜɪʙɪᴛᴇᴅ.</i></b>\n
+<b><i>Aᴅᴜʟᴛ Cᴏɴᴛᴇɴᴛ Allowed.</i></b>\n
 <i><b>🧑‍💻 Rᴇᴘᴏʀᴛ Bᴜɢs Tᴏ <a href='https://telegram.me/RishuBotz_Bot'>Dᴇᴠᴇʟᴏᴘᴇʀ 👮</a></b></i>"""
 
     ABOUT_TEXT = """
@@ -87,7 +87,7 @@ class BUTTON(object):
         [
             [
                 InlineKeyboardButton('Hᴇʟᴘ 🆘', callback_data='help'),
-                InlineKeyboardButton('Owner 🚀', url='https://t.me/TishuBotz_Bot')
+                InlineKeyboardButton('Owner 🚀', url='https://t.me/RishuBotz_Bot')
             ],
             [
                 InlineKeyboardButton('Cʟᴏsᴇ ❌', callback_data='close'),
