@@ -46,7 +46,7 @@ class Telegram:
     VERIFY_PIC = env.get('VERIFY_PIC', "https://files.catbox.moe/ydf8d4.jpg")
     MULTI_CLIENT = False
     FLOG_CHANNEL = int(env.get("FLOG_CHANNEL", "-1003128620879"))   # Logs channel for file logs
-    ULOG_CHANNEL = int(env.get("ULOG_CHANNEL", "-1003128620879"))   # Logs channel for user logs
+    ULOG_CHANNEL = int(env.get("ULOG_CHANNEL", "-1002987928500"))   # Logs channel for user logs
     MODE = env.get("MODE", "primary")
     SECONDARY = True if MODE.lower() == "secondary" else False
     AUTH_USERS = list(set(int(x) for x in str(env.get("AUTH_USERS", "6286894502")).split()))
