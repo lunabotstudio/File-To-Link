@@ -25,13 +25,13 @@ class LANG(object):
 <b><i>➠ Sᴇɴᴅ Mᴇ Aɴʏ Dᴏᴄᴜᴍᴇɴᴛ Oʀ Mᴇᴅɪᴀ</i></b>
 <b><i>➠ I Wɪʟʟ Pʀᴏᴠɪᴅᴇ Sᴛʀᴇᴀᴍᴀʙʟᴇ Lɪɴᴋ</i></b>\n
 <b><i>Aᴅᴜʟᴛ Cᴏɴᴛᴇɴᴛ Sᴛʀɪᴄᴛʟʏ Pʀᴏʜɪʙɪᴛᴇᴅ.</i></b>\n
-<i><b>🧑‍💻 Rᴇᴘᴏʀᴛ Bᴜɢs Tᴏ <a href='https://telegram.me/myselfneon'>Dᴇᴠᴇʟᴏᴘᴇʀ 👮</a></b></i>"""
+<i><b>🧑‍💻 Rᴇᴘᴏʀᴛ Bᴜɢs Tᴏ <a href='https://telegram.me/RishuBotz_Bot'>Dᴇᴠᴇʟᴏᴘᴇʀ 👮</a></b></i>"""
 
     ABOUT_TEXT = """
 <b><i>➠ Mʏ Nᴀᴍᴇ : {}</i></b>\n
 <b><i>➠ Vᴇʀsɪᴏɴ : {} [Stable]</i></b>
 <b><i>➠ Uᴘᴅᴀᴛᴇᴅ Oɴ : 28 September 2025</i></b>
-<b><i>➠ Dᴇᴠᴇʟᴏᴘᴇʀ : <a href='https://t.me/MyselfNeon'>MyselfNeon</a></i></b> 
+<b><i>➠ Dᴇᴠᴇʟᴏᴘᴇʀ : <a href='https://t.me/RishuBotz_Bot'>Rishu Botz</a></i></b> 
 <b><i>➠ Lɪʙʀᴀʀʏ : <a href='https://docs.pyrogram.org/'>Pʏʀᴏɢʀᴀᴍ</a></i></b> 
 <b><i>➠ Lᴀɴɢᴜᴀɢᴇ : <a href='https://www.python.org/download/releases/3.0/'>Pʏᴛʜᴏɴ 𝟹</a></i></b> 
 <b><i>➠ DᴀᴛᴀBᴀsᴇ : <a href='https://www.mongodb.com/'>Mᴏɴɢᴏ DB</a></i></b> 
@@ -66,6 +66,8 @@ class BUTTON(object):
             ],
             [
                 InlineKeyboardButton("🔥 Uᴘᴅᴀᴛᴇ Cʜᴀɴɴᴇʟ", url=f'https://t.me/{Telegram.UPDATES_CHANNEL}')
+            ],[
+                InlineKeyboardButton("Share Me", url=f'http://t.me/share/url?url=%2A%2AHey%20👋,%2A%2A%0A%2A%2ACheckout%20%2A%2A%40LunaFileToLinkBot%2A%2A%20for%20searching%20latest%20movies%20and%20series%20in%20multiple%20languages,%20it's%20just%20a%20awesome%20bot%20😍%2A%2A}')
             ]
         ]
     )
@@ -73,7 +75,7 @@ class BUTTON(object):
     HELP_BUTTONS = InlineKeyboardMarkup(
         [
             [
-                InlineKeyboardButton('Sᴜᴘᴘᴏʀᴛ Gʀᴘ 🦠', url='https://t.me/+o1s-8MppL2syYTI9'),
+                InlineKeyboardButton('Sᴜᴘᴘᴏʀᴛ Gʀᴘ 🦠', url='https://t.me/Luna_Flix_Chat'),
                 InlineKeyboardButton("Aʙᴏᴜᴛ 😎", callback_data='about')
             ],
             [
@@ -87,7 +89,7 @@ class BUTTON(object):
         [
             [
                 InlineKeyboardButton('Hᴇʟᴘ 🆘', callback_data='help'),
-                InlineKeyboardButton('Sᴏᴜʀᴄᴇ 🚀', url='https://github.com/MyselfNeon')
+                InlineKeyboardButton('Owner 🚀', url='https://t.me/TishuBotz_Bot')
             ],
             [
                 InlineKeyboardButton('Cʟᴏsᴇ ❌', callback_data='close'),
